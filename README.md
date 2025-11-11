@@ -15,7 +15,7 @@
 - 🌱 Currently exploring **WebSockets**, **System Design**, and **Microservices**.  
 - ⚙️ Skilled in **Backend APIs**, **Database Design**, **Authentication Systems**, and **Scalable Web Apps**.  
 - 💬 Ask me about **Django**, **REST APIs**, **React**, or **Deployment (Docker/Nginx/AWS)**.  
-- 📫 Reach me at: **ganeshrajpoot86@gmail.com** (replace with your real email)  
+- 📫 Reach me at: **ganeshrajpoot86@gmail.com**  
 - ⚡ Fun fact: I love automating boring stuff with Python!
 
 ---
