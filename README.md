@@ -11,7 +11,7 @@
 ---
 
 ### 💫 About Me
-- 💻 I’m a **Software Developer** with 3.5+ years of experience in **Python (Django)** and modern web technologies.  
+- 💻 I’m a **Software Developer** with 4+ years of experience in **Python (Django)** and modern web technologies.  
 - 🌱 Currently exploring **WebSockets**, **System Design**, and **Microservices**.  
 - ⚙️ Skilled in **Backend APIs**, **Database Design**, **Authentication Systems**, and **Scalable Web Apps**.  
 - 💬 Ask me about **Django**, **REST APIs**, **React**, or **Deployment (Docker/Nginx/AWS)**.  
