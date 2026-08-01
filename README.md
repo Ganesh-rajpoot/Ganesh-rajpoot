@@ -2,6 +2,19 @@
 Hi 👋 I'm Ganesh Rajpoot
 </h1>
 
+## 🚀 Professional Highlights
+
+- 💼 4+ Years of Professional Experience
+- 🐍 Python | Django | FastAPI | Flask
+- ⚛️ React.js | JavaScript
+- ☁️ AWS | Docker | Nginx | Gunicorn
+- 🗄️ PostgreSQL | MySQL | MongoDB | Redis
+- 🤖 OpenAI API | ChatGPT Integration
+- 💳 PhonePe Payment Gateway
+- 🔐 JWT Authentication | RBAC
+- 📡 REST APIs | WebSockets
+- ⚡ ETL Pipelines | Microservices
+
 <h3 align="center">
 Python Backend Engineer | Django | DRF | FastAPI | React | AWS
 </h3>
@@ -74,54 +87,79 @@ I enjoy designing APIs, optimizing databases, integrating third-party services, 
 
 ---
 
-# 🏆 Featured Projects
+# 🚀 Featured Projects
+
+## 🎓 Mentorship Platform
+**Tech Stack:** Django • Django REST Framework • React.js • PostgreSQL • AWS • Docker • PhonePe
+
+- 👨‍🏫 Mentor onboarding & profile management
+- 📅 Session booking & slot scheduling
+- 💳 PhonePe payment gateway integration
+- 🔐 JWT Authentication & Role-Based Access Control (RBAC)
+- ☁️ Dockerized deployment on AWS using Gunicorn & Nginx
+
+---
+
+## 📊 MauStats Government Analytics Platform
+**Tech Stack:** Python • Django • FastAPI • PostgreSQL • MongoDB • Apache Hudi
+
+- 📈 Government analytics dashboard
+- ⚡ Processed millions of records using ETL pipelines
+- 🔍 Built secure REST APIs
+- 🚀 Optimized backend services for high-volume datasets
+- 🏗️ Worked in a Microservices Architecture
+
+---
+
+## 🤝 TradeIndia Instant Connect Platform
+**Tech Stack:** Python • Django • PostgreSQL • OpenAI API • REST APIs
+
+- 💬 Live B2B communication platform
+- 🤖 Integrated OpenAI ChatGPT APIs
+- 📞 Developed an intelligent IVR system
+- 🎥 Automated content generation using Synthesia API
+- ⚡ Improved platform performance and workflow automation
+
+---
+
+## 🛡️ Scalable KYC & Re-KYC Platform
+**Tech Stack:** Python • Django • Flask • PostgreSQL • Redis
+
+- ✅ Digital KYC & Re-KYC workflows
+- 🆔 PAN Verification, DigiLocker, CDSL & CVL KRA integrations
+- 🔐 Role-Based Access Control (RBAC)
+- 📜 Audit logging & document verification
+- ⚡ Redis caching for high-performance APIs
+
+---
 
 ## 🛒 My99Store
+**Tech Stack:** Django • React • PostgreSQL
 
-✔ Django REST API
-
-✔ React
-
-✔ PostgreSQL
-
-✔ Payment Gateway
-
-✔ Admin Panel
+- 🛍️ E-commerce platform
+- 💳 Payment integration
+- 📦 Product & Order Management
+- 👨‍💼 Admin Dashboard
 
 ---
 
 ## 🍱 Swaad-e-Aangan
+**Tech Stack:** Django • React • REST API
 
-✔ Online Tiffin Ordering
-
-✔ REST APIs
-
-✔ User Authentication
-
-✔ Admin Dashboard
+- 🍽️ Online Tiffin Ordering
+- 📱 User Dashboard
+- 🚚 Order Tracking
+- 🔐 Secure Authentication
 
 ---
 
 ## 👨‍💼 Corporate Bhaiya
+**Tech Stack:** Django • React • PostgreSQL
 
-✔ Learning Platform
-
-✔ Authentication
-
-✔ Payments
-
-✔ Dashboard
-
----
-
-## 💬 Real-time Chat
-
-✔ Django Channels
-
-✔ Redis
-
-✔ WebSocket
-
+- 🎯 Career Mentorship Platform
+- 💳 Payment Integration
+- 📅 Booking Management
+- 👨‍💻 Mentor Dashboard
 ---
 
 # 📊 GitHub Stats
