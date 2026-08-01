@@ -1,5 +1,5 @@
 ## Hi there 👋
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=Ganesh-rajpoot&theme=onedark&no-bg=true&margin-w=15&no-frame=true&margin-h=55" alt="Ganesh-rajpoot" /></p>
+<p align="center"><img src=https://ganesh-rajpoot.github.io/portpolio/assets/img/profile/ganesh2.jpeg" alt="Ganesh-rajpoot" /></p>
 
 
 
